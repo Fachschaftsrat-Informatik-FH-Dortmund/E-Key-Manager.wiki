@@ -5,7 +5,7 @@ Es stehen 3 Bereiche zur Verfügung
 - /studenten
 - /ekeys
 
-/ausleihen
+# /ausleihen
 
 Alle aktiven 
 /ausleihen
