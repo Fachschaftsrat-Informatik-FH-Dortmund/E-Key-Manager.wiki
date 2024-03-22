@@ -10,9 +10,13 @@ Es stehen 3 Bereiche zur Verfügung
 - Alle aktiven 
 - /ausleihen
 
+***
+
 - Alle Verträge inkl nicht aktiv (Ende gesetzt)
 - /ausleihen?alte=<irgend ein Wert, ist aber egal>
 
+
+***
 
 - /ausleihen?ekeyid=<Wert>&alte=<wert>
 - /ausleihen?matrnr=<Wert>&alte=<wert>
