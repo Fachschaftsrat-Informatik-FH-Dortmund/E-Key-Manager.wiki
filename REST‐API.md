@@ -1,0 +1,20 @@
+Die Root URL ist /api/v1
+
+Es stehen 3 Bereiche zur Verfügung
+- /ausleihen
+- /studenten
+- /ekeys
+
+/ausleihen
+
+Alle aktiven 
+/ausleihen
+
+Alle Verträge inkl nicht aktiv (Ende gesetzt)
+/ausleihen?alte=<irgend ein Wert, ist aber egal>
+
+
+/ausleihen?ekeyid=<Wert>&alte=<wert>
+/ausleihen?matrnr=<Wert>&alte=<wert>
+/ausleihen?ausleihnr=<Wert>&alte=<wert>
+
