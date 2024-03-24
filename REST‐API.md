@@ -24,5 +24,12 @@ Es stehen 3 Bereiche zur Verfügung
 
 # /ekey
 
+- /getEkeys
+Alle Ekeys auflisten
+
+### Mögliche Parameter:
+- besitzer,zustand,berechtigung
+- Filtern mit allen zusammen möglich
+
 
 
