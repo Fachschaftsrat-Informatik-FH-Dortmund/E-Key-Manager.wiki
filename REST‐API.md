@@ -22,3 +22,7 @@ Es stehen 3 Bereiche zur Verfügung
 - /ausleihen?matrnr=<Wert>&alte=<wert>
 - /ausleihen?ausleihnr=<Wert>&alte=<wert>
 
+# /ekey
+
+
+
