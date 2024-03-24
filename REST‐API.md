@@ -1,9 +1,10 @@
 Die Root URL ist /api/v1
 
-Es stehen 3 Bereiche zur Verfügung
+Es stehen 4 Bereiche zur Verfügung
 - /ausleihen
 - /studenten
 - /ekeys
+- /kasse
 
 # /ausleihen
 
