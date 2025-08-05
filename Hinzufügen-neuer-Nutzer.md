@@ -8,7 +8,7 @@ https://console.firebase.google.com/u/1/project/e-key-manager/authentication/use
 Für die Verbindung muss ein Zertifikat in Windows installiert werden.
 Dieses muss per SSH erstellt werden auf dem Hetzner Server
 
-<Name> muss durch eine Bezeichnung ersetzt werden
+`<Name>` muss durch eine Bezeichnung ersetzt werden
 
 1. `cd /CertificateAuthCA`
 2. `openssl genrsa -des3 -out <Name>.key 2048`
