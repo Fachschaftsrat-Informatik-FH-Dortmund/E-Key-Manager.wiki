@@ -22,5 +22,5 @@ Dieses muss per SSH erstellt werden auf dem Hetzner Server
 1. Die .pfx Datei selber runterladen oder von einem freundlichen admin bereitgestellt bekommen
 2. Die Datei kann dann noch unbenannt werden damit man weiß, dass das Zertifikat vom FSR Hetzner Server stammt.
 3. Installationsmanager durch Doppelklick auf Datei aufrufen und folgen <img width="525" height="510" alt="image" src="https://github.com/user-attachments/assets/691323f7-d284-4398-b1ab-71adc2fc3b07" />
-4. Es wird nach Passwort gefragt, hier das Zuvor deklarierte "Export Password" eintragen
+4. Es wird nach Passwort gefragt, hier das "Export Password" für das jeweilige Zertifikat eintragen (Passwortmanager)
 5. admin.ekey.fsrfb4.de aufrufen im Browser und das Zertifikat auswählen.
